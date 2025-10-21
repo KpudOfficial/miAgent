@@ -1,0 +1,149 @@
+/* === MIAGENT AUTH PAGE === */
+:root {
+  --mtn-yellow: #ffd300;
+  --mtn-yellow-dark: #f2c200;
+  --mtn-black: #0a0a0a;
+  --radius-md: 10px;
+  --shadow-soft: 0 8px 26px rgba(0, 0, 0, 0.08);
+  --shadow-hover: 0 10px 32px rgba(0, 0, 0, 0.12);
+  font-family: "Segoe UI", Roboto, system-ui, -apple-system, "Helvetica Neue", Arial;
+}
+
+/* === Page background === */
+.auth-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fff7b2 0%, #fff 60%);
+}
+
+/* === Form card === */
+.form-container {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 2rem;
+  box-shadow: var(--shadow-soft);
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* === Headings === */
+.form-container h1 {
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--mtn-black);
+  margin-bottom: 1rem;
+}
+
+/* === Form structure === */
+.form-group {
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-label {
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 0.35rem;
+  font-size: 0.95rem;
+}
+
+.form-input {
+  padding: 0.75rem 0.9rem;
+  border-radius: var(--radius-md);
+  border: 1px solid #d0d0d0;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-input:focus {
+  border-color: var(--mtn-yellow);
+  box-shadow: 0 0 0 4px rgba(255, 211, 0, 0.2);
+}
+
+/* === Error message === */
+.form-error {
+  background: #fff2f0;
+  color: #b00020;
+  border-left: 4px solid #b00020;
+  padding: 0.7rem 1rem;
+  border-radius: var(--radius-md);
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+/* === Buttons === */
+.btn-primary {
+  background: linear-gradient(180deg, var(--mtn-yellow), var(--mtn-yellow-dark));
+  border: none;
+  color: var(--mtn-black);
+  font-weight: 700;
+  padding: 0.65rem 1rem;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  box-shadow: 0 6px 18px rgba(242, 194, 0, 0.1);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover);
+}
+
+/* === Form actions === */
+.form-actions {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  text-align: center;
+}
+
+.form-actions p {
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.form-actions p button,
+.form-actions p span {
+  background: none;
+  border: none;
+  color: var(--mtn-black);
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0;
+  text-decoration: underline;
+}
+
+/* === Step Two container (Signup) === */
+.form-step-two {
+  margin-top: 1rem;
+  border-top: 1px solid #eee;
+  padding-top: 1rem;
+}
+
+/* === Responsive tweaks === */
+@media (max-width: 480px) {
+  .form-container {
+    max-width: 90%;
+    padding: 1.4rem 1rem;
+    border-radius: 10px;
+  }
+}
